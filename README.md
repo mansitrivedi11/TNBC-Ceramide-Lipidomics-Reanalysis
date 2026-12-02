@@ -85,13 +85,13 @@ The analysis uses R and the `readxl` package.
 Run scripts sequentially from the repository root:
 
 ```r
-source("scripts/01_data_preparation.R")
-source("scripts/02_CERS2_knockout_reference.R")
-source("scripts/03_CERS2_TNBC_comparison.R")
-source("scripts/04_LCMS_quality_control.R")
-source("scripts/05_normalization_differential_analysis.R")
-source("scripts/06_ceramide_chain_length_analysis.R")
-source("scripts/07_validation_sensitivity_analysis.R")
+source("01_data_preparation.R")
+source("02_CERS2_knockout_reference.R")
+source("03_CERS2_TNBC_comparison.R")
+source("04_LCMS_quality_control.R")
+source("05_normalization_differential_analysis.R")
+source("06_ceramide_chain_length_analysis.R")
+source("07_validation_sensitivity_analysis.R")
 ```
 
 ## Limitations
